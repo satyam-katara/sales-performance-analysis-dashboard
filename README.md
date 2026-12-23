@@ -6,6 +6,22 @@ The **Sales Performance Analysis Dashboard** is an interactive Business Intellig
 
 ---
 
+## 🖼️ Dashboard Screenshots
+
+### 1. Executive Sales Dashboard
+![Executive Sales Dashboard](screenshots/01-executive-sales-dashboard.jpg)
+
+### 2. Product Performance
+![Product Performance](screenshots/02-product-performance.jpg)
+
+### 3. Sales Comparison (2022 vs 2023)
+![Sales Comparison](screenshots/03-sales-comparison.jpg)
+
+### 4. Transaction Explorer
+![Transaction Explorer](screenshots/04-transaction-explorer.jpg)
+
+---
+
 ## 🎯 Business Objectives
 
 - Analyze overall sales performance.
@@ -33,6 +49,11 @@ The **Sales Performance Analysis Dashboard** is an interactive Business Intellig
 ```
 sales-performance-analysis-dashboard/
 │
+├── screenshots/
+│   ├── 01-executive-sales-dashboard.jpg
+│   ├── 02-product-performance.jpg
+│   ├── 03-sales-comparison.jpg
+│   └── 04-transaction-explorer.jpg
 ├── Sales_Performance_Analysis_Dashboard.pbix
 ├── Store-Data.xlsx
 ├── Project-Requirements.pptx
@@ -48,6 +69,7 @@ sales-performance-analysis-dashboard/
 | **Sales_Performance_Analysis_Dashboard.pbix** | Interactive Power BI dashboard |
 | **Store-Data.xlsx** | Source sales dataset |
 | **Project-Requirements.pptx** | Business requirements and project objectives |
+| **screenshots/** | Dashboard page screenshots |
 
 ---
 
@@ -85,8 +107,6 @@ sales-performance-analysis-dashboard/
 - Data Visualization
 - Business Analytics
 - Analytical Thinking
-
----
 
 
 ## 🚀 Getting Started
